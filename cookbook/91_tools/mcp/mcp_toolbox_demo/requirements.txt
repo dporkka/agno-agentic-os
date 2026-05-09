@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml -o requirements.txt
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.15
+aiohttp==3.13.4
     # via toolbox-core
 aiosignal==1.4.0
     # via aiohttp
@@ -93,9 +93,9 @@ pydantic-core==2.33.2
     # via pydantic
 pydantic-settings==2.10.1
     # via mcp
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.27
     # via mcp
 referencing==0.36.2
     # via
